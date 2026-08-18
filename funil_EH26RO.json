@@ -1,0 +1,427 @@
+{
+    "name": "Cl\u00ednica Inga Odonto",
+    "nodes": [
+        {
+            "id": "wpp_0",
+            "type": "whatsapp",
+            "position": {
+                "x": 80,
+                "y": -1
+            },
+            "data": {
+                "messages[0][type]": "text",
+                "messages[0][timer]": "1",
+                "messages[0][content]": "Ol\u00e1! \ud83d\ude01 Seja bem-vindo(a) \u00e0 nossa cl\u00ednica odontol\u00f3gica!\n\nSou sua assistente virtual e estou aqui para te ajudar com informa\u00e7\u00f5es sobre nossos servi\u00e7os.\n\nPrimeiro, como posso te chamar?",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "Ol\u00e1! \ud83d\ude01 Seja bem-vindo(a) \u00e0 nossa cl\u00ednica odontol\u00f3gica!\n\nSou sua assistente virtual e estou aqui para te ajudar com informa\u00e7\u00f5es sobre nossos servi\u00e7os.\n\nPrimeiro, como posso te chamar?",
+                        "timer": 1,
+                        "options": []
+                    }
+                ],
+                "name": "Boas-vindas"
+            }
+        },
+        {
+            "id": "wpp_servicos",
+            "type": "whatsapp",
+            "position": {
+                "x": 500,
+                "y": 0
+            },
+            "data": {
+                "messages[0][type]": "text",
+                "messages[0][timer]": "1",
+                "messages[0][content]": "Muito Prazer! \ud83d\ude0a\n\nO que voc\u00ea gostaria de saber hoje?",
+                "option_text": "\ud83d\udc69\u200d\ud83d\udcbc Falar com atendente",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "Muito Prazer! \ud83d\ude0a\n\nO que voc\u00ea gostaria de saber hoje?",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83e\uddb7 Clareamento dental"
+                            },
+                            {
+                                "text": "\ud83d\udd27 Aparelho ortod\u00f4ntico"
+                            },
+                            {
+                                "text": "\ud83c\udf1f Implante dent\u00e1rio"
+                            },
+                            {
+                                "text": "\ud83e\ude7a Limpeza e preven\u00e7\u00e3o"
+                            },
+                            {
+                                "text": "\ud83d\udc8e Facetas e lentes"
+                            },
+                            {
+                                "text": "\ud83d\udccd Onde nos encontrar"
+                            },
+                            {
+                                "text": "\ud83d\udc69\u200d\ud83d\udcbc Falar com atendente"
+                            }
+                        ]
+                    }
+                ],
+                "name": "Menu Servi\u00e7os"
+            }
+        },
+        {
+            "id": "wpp_clareamento",
+            "type": "whatsapp",
+            "position": {
+                "x": 920,
+                "y": -900
+            },
+            "data": {
+                "name": "Clareamento",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "\ud83e\uddb7 Clareamento Dental\n\nOferecemos duas modalidades:\n\n\u2728 Clareamento a laser (consult\u00f3rio)\nResultado em 1 sess\u00e3o\nA partir de R$ 400,00\n\n\u2728 Clareamento caseiro (moldeiras)\nResultado em 2 a 3 semanas\nA partir de R$ 250,00\n\nOs valores podem variar conforme avalia\u00e7\u00e3o. Consulta de avalia\u00e7\u00e3o gratuita! \ud83c\udf89",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83d\udcc5 Agendar avalia\u00e7\u00e3o gratuita"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Ver outros servi\u00e7os"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wpp_aparelho",
+            "type": "whatsapp",
+            "position": {
+                "x": 920,
+                "y": -540
+            },
+            "data": {
+                "name": "Aparelho",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "\ud83d\udd27 Aparelho Ortod\u00f4ntico\n\nTrabalhamos com diversas op\u00e7\u00f5es:\n\n\ud83d\udd35 Aparelho met\u00e1lico convencional\nA partir de R$ 180,00/m\u00eas\n\n\u26aa Aparelho cer\u00e2mico (est\u00e9tico)\nA partir de R$ 250,00/m\u00eas\n\n\ud83d\udca0 Aparelho autoligado (Damon)\nA partir de R$ 300,00/m\u00eas\n\n\ud83e\uded9 Alinhadores invis\u00edveis\nA partir de R$ 350,00/m\u00eas\n\nConsulta de avalia\u00e7\u00e3o gratuita! \ud83d\ude01",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83d\udcc5 Agendar avalia\u00e7\u00e3o gratuita"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Ver outros servi\u00e7os"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wpp_implante",
+            "type": "whatsapp",
+            "position": {
+                "x": 920,
+                "y": -180
+            },
+            "data": {
+                "name": "Implante",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "\ud83c\udf1f Implante Dent\u00e1rio\n\nO implante \u00e9 a solu\u00e7\u00e3o mais moderna para substituir dentes perdidos!\n\n\ud83d\udca0 Implante unit\u00e1rio\nA partir de R$ 1.800,00\n\n\ud83d\udca0 Implante com protocolo (arcada completa)\nA partir de R$ 9.500,00\n\nParcelamos em at\u00e9 12x! \ud83d\udcb3\nAvalia\u00e7\u00e3o gratuita com nosso especialista.",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83d\udcc5 Agendar avalia\u00e7\u00e3o gratuita"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Ver outros servi\u00e7os"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wpp_limpeza",
+            "type": "whatsapp",
+            "position": {
+                "x": 920,
+                "y": 180
+            },
+            "data": {
+                "name": "Limpeza",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "\ud83e\ude7a Limpeza e Preven\u00e7\u00e3o\n\nCuidar da sa\u00fade bucal come\u00e7a pela preven\u00e7\u00e3o!\n\n\u2705 Profilaxia (limpeza profissional)\nA partir de R$ 120,00\n\n\u2705 Raspagem e alisamento radicular\nA partir de R$ 200,00 por quadrante\n\n\u2705 Aplica\u00e7\u00e3o de fl\u00faor\nA partir de R$ 60,00\n\n\u2705 Consulta de avalia\u00e7\u00e3o\nGRATUITA \ud83c\udf89\n\nRecomendamos limpeza a cada 6 meses!",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83d\udcc5 Agendar avalia\u00e7\u00e3o gratuita"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Ver outros servi\u00e7os"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wpp_facetas",
+            "type": "whatsapp",
+            "position": {
+                "x": 920,
+                "y": 540
+            },
+            "data": {
+                "name": "Facetas",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "\ud83d\udc8e Facetas e Lentes de Contato Dental\n\nTransforme seu sorriso com est\u00e9tica avan\u00e7ada!\n\n\u2728 Lentes de contato dental (ultrafinas)\nA partir de R$ 800,00 por dente\n\n\u2728 Facetas de porcelana\nA partir de R$ 600,00 por dente\n\n\u2728 Facetas em resina composta\nA partir de R$ 250,00 por dente\n\nParcelamos em at\u00e9 12x! \ud83d\udcb3\nVenha fazer sua avalia\u00e7\u00e3o gratuita! \ud83d\ude01",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\ud83d\udcc5 Agendar avalia\u00e7\u00e3o gratuita"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Ver outros servi\u00e7os"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wpp_confirm",
+            "type": "whatsapp",
+            "position": {
+                "x": 1340,
+                "y": -720
+            },
+            "data": {
+                "name": "Confirma\u00e7\u00e3o",
+                "contact": "Cl\u00ednica Odonto",
+                "avatar": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=100&h=100&fit=crop",
+                "messages": [
+                    {
+                        "type": "text",
+                        "content": "Perfeito! \ud83c\udf89 Preparei um resumo do seu interesse para enviar \u00e0 nossa equipe pelo WhatsApp.\n\nUma atendente vai confirmar seu agendamento o mais r\u00e1pido poss\u00edvel! \ud83d\udcc5\n\nDeseja continuar?",
+                        "timer": 1,
+                        "options": [
+                            {
+                                "text": "\u2705 Sim, enviar agora!"
+                            },
+                            {
+                                "text": "\u21a9\ufe0f Voltar ao menu"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "sw_0",
+            "type": "send-whatsapp",
+            "position": {
+                "x": 1760,
+                "y": -780
+            },
+            "data": {
+                "country_code": "55",
+                "phone_number": "11999999999",
+                "collect_answers": true,
+                "message": "",
+                "name": "Atendente",
+                "comment": ""
+            }
+        },
+        {
+            "id": "rd_maps",
+            "type": "redirect",
+            "position": {
+                "x": 1340,
+                "y": 900
+            },
+            "data": {
+                "name": "Google Maps",
+                "url": "https://maps.google.com"
+            }
+        },
+        {
+            "id": "sw_atendente",
+            "type": "send-whatsapp",
+            "position": {
+                "x": 1340,
+                "y": 1100
+            },
+            "data": {
+                "name": "Falar c/ Atendente",
+                "country_code": "55",
+                "phone_number": "11999999999",
+                "message": "Ol\u00e1! Vim pelo chat e gostaria de falar com uma atendente.",
+                "collect_answers": false
+            }
+        },
+        {
+            "id": "node_0ll1cesc9",
+            "type": "html",
+            "data": {
+                "show_button": false,
+                "button_color": "green",
+                "button_text": "PR\u00d3XIMO \u27a1\ufe0f",
+                "name": "HTML",
+                "html_content": "<!DOCTYPE html>\n<html lang=\"pt-BR\"><head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Inga Odonto - Cl\u00ednica Odontol\u00f3gica</title>\n  <style>\n    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}\n    :root{\n      --olive:#6b7c45;--olive-dark:#4e5c31;--olive-light:#8fa55a;\n      --olive-pale:#e8eedd;--cream:#fafaf6;--text:#2c2c2c;--text-light:#5a5a5a;\n      --white:#ffffff;--shadow:0 4px 24px rgba(107,124,69,0.18);\n    }\n    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--text);min-height:100vh}\n    .page{display:none;min-height:100vh;animation:fadeInPage .5s ease forwards}\n    .page.active{display:block}\n    @keyframes fadeInPage{from{opacity:0}to{opacity:1}}\n\n    /* \u2500\u2500 PAGE 1 \u2500\u2500 */\n    #page1{background:linear-gradient(160deg,#f5f7ee 0%,#eef1e4 50%,#e8edda 100%);padding:40px 20px 60px}\n    .bio-wrap{max-width:480px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:20px}\n\n    .fade-el{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}\n    .fade-el.visible{opacity:1;transform:translateY(0)}\n\n    /* Logo */\n    .logo-ring{width:110px;height:110px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--olive-light),var(--olive-dark));box-shadow:0 6px 28px rgba(107,124,69,0.35)}\n    .logo-inner{width:100%;height:100%;border-radius:50%;background:var(--white);display:flex;align-items:center;justify-content:center;overflow:hidden}\n    .logo-inner svg{width:64px;height:64px}\n\n    /* Title */\n    .clinic-title{font-size:1.55rem;font-weight:700;color:var(--olive-dark);text-align:center;letter-spacing:.5px}\n    .clinic-sub{font-size:.88rem;color:var(--text-light);text-align:center;margin-top:4px}\n\n    /* Divider */\n    .divider{width:60px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--olive-light),var(--olive-dark))}\n\n    /* Hero image */\n    .hero-img-wrap{width:100%;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}\n    .hero-img-wrap img{width:100%;height:220px;object-fit:cover;display:block}\n\n    /* Tagline */\n    .tagline{text-align:center;font-size:.97rem;color:var(--text-light);line-height:1.6;padding:0 8px}\n    .tagline strong{color:var(--olive-dark)}\n\n    /* Links */\n    .links-list{width:100%;display:flex;flex-direction:column;gap:12px}\n    .link-btn{display:flex;align-items:center;gap:14px;background:var(--white);border:2px solid transparent;border-radius:14px;padding:14px 20px;text-decoration:none;color:var(--text);font-size:.95rem;font-weight:600;box-shadow:0 2px 12px rgba(107,124,69,.12);transition:all .25s ease;cursor:pointer;width:100%}\n    .link-btn:hover{border-color:var(--olive-light);background:var(--olive-pale);transform:translateY(-2px);box-shadow:0 6px 20px rgba(107,124,69,.22)}\n    .link-btn .ico{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}\n    .ico-green{background:linear-gradient(135deg,var(--olive-light),var(--olive-dark))}\n    .ico-teal{background:linear-gradient(135deg,#5aaa8c,#2e7d62)}\n    .ico-blue{background:linear-gradient(135deg,#6a9fd8,#3a6fa8)}\n    .ico-gold{background:linear-gradient(135deg,#d4a84b,#a07030)}\n    .link-btn .lbl{flex:1;text-align:left}\n    .link-btn .lbl span{display:block;font-size:.75rem;font-weight:400;color:var(--text-light)}\n\n    /* Main CTA */\n    #startBtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px 24px;background:linear-gradient(135deg,var(--olive-light),var(--olive-dark));border:none;border-radius:16px;color:var(--white);font-size:1.08rem;font-weight:700;letter-spacing:.4px;cursor:pointer;box-shadow:0 8px 28px rgba(107,124,69,.38);transition:all .25s ease;position:relative;overflow:hidden}\n    #startBtn:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(107,124,69,.48)}\n    #startBtn:active{transform:translateY(0)}\n    .btn-shine{position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);animation:shine 2.5s infinite}\n    @keyframes shine{0%{left:-100%}60%,100%{left:150%}}\n\n    /* Spinner */\n    .spinner{width:22px;height:22px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none}\n    @keyframes spin{to{transform:rotate(360deg)}}\n\n    /* Footer */\n    .bio-footer{font-size:.75rem;color:#aaa;text-align:center;margin-top:8px}\n\n    /* \u2500\u2500 PAGE 2 \u2500\u2500 */\n    #page2{background:linear-gradient(160deg,#f5f7ee 0%,#eef1e4 100%);padding:0 0 60px}\n    .form-header{background:linear-gradient(135deg,var(--olive-dark),var(--olive));padding:36px 24px 50px;text-align:center;position:relative}\n    .form-header h1{color:#fff;font-size:1.4rem;font-weight:700;margin-bottom:6px}\n    .form-header p{color:rgba(255,255,255,.82);font-size:.88rem}\n    .back-btn{position:absolute;top:18px;left:18px;background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:10px;padding:8px 14px;font-size:.85rem;cursor:pointer;display:flex;align-items:center;gap:6px;font-weight:600;transition:background .2s}\n    .back-btn:hover{background:rgba(255,255,255,.32)}\n\n    .form-card{max-width:480px;margin:-28px auto 0;background:#fff;border-radius:24px;box-shadow:0 8px 40px rgba(107,124,69,.18);padding:32px 28px}\n    .form-section-label{font-size:.78rem;font-weight:700;color:var(--olive);text-transform:uppercase;letter-spacing:1px;margin:20px 0 10px}\n    .form-section-label:first-of-type{margin-top:0}\n    .field{margin-bottom:16px}\n    .field label{display:block;font-size:.85rem;font-weight:600;color:var(--text-light);margin-bottom:6px}\n    .field input,.field select,.field textarea{width:100%;padding:12px 16px;border:2px solid #e4e8da;border-radius:12px;font-size:.93rem;color:var(--text);background:#fafaf6;outline:none;transition:border-color .2s,box-shadow .2s;font-family:inherit}\n    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--olive-light);box-shadow:0 0 0 4px rgba(143,165,90,.15)}\n    .field textarea{resize:vertical;min-height:80px}\n    .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n    .notice{background:var(--olive-pale);border-left:4px solid var(--olive-light);border-radius:8px;padding:12px 16px;font-size:.82rem;color:var(--olive-dark);line-height:1.5;margin:20px 0}\n    .submit-btn{width:100%;padding:16px;background:linear-gradient(135deg,var(--olive-light),var(--olive-dark));border:none;border-radius:14px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;box-shadow:0 6px 24px rgba(107,124,69,.34);transition:all .25s ease;margin-top:8px;display:flex;align-items:center;justify-content:center;gap:10px}\n    .submit-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(107,124,69,.44)}\n\n    /* Success */\n    .success-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;align-items:center;justify-content:center;padding:20px}\n    .success-overlay.show{display:flex}\n    .success-card{background:#fff;border-radius:24px;padding:40px 32px;text-align:center;max-width:380px;width:100%;animation:popIn .4s cubic-bezier(.34,1.56,.64,1) forwards}\n    @keyframes popIn{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}\n    .success-icon{font-size:3.5rem;margin-bottom:12px}\n    .success-card h2{color:var(--olive-dark);font-size:1.3rem;margin-bottom:10px}\n    .success-card p{color:var(--text-light);font-size:.9rem;line-height:1.6}\n    .success-card button{margin-top:24px;padding:13px 32px;background:linear-gradient(135deg,var(--olive-light),var(--olive-dark));border:none;border-radius:12px;color:#fff;font-weight:700;font-size:.95rem;cursor:pointer}\n\n    @media(max-width:400px){.row2{grid-template-columns:1fr}.form-card{padding:24px 18px}}\n  </style>\n</head>\n<body>\n\n<!-- \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PAGE 1 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 -->\n<div id=\"page1\" class=\"page active\">\n  <div class=\"bio-wrap\">\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.05s\">\n      <div class=\"logo-ring\">\n        <div class=\"logo-inner\">\n          <svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n            <circle cx=\"32\" cy=\"32\" r=\"32\" fill=\"#e8eedd\"></circle>\n            <path d=\"M20 22c0-5.523 4.477-10 10-10h4c5.523 0 10 4.477 10 10 0 3.5-1.5 6.5-3.8 8.5L38 46c0 2.2-1.8 4-4 4s-4-1.8-4-4l-1.2-2.5L27.6 46c0 2.2-1.8 4-4 4s-4-1.8-4-4l-1.2-15.5C16 28.5 20 25.5 20 22z\" fill=\"#6b7c45\"></path>\n            <path d=\"M27 16h10M24 20c0 0 2 3 8 3s8-3 8-3\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"></path>\n            <circle cx=\"32\" cy=\"13\" r=\"2\" fill=\"#8fa55a\"></circle>\n          </svg>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.15s\">\n      <div class=\"clinic-title\">Inga Odonto</div>\n      <div class=\"clinic-sub\">Cl\u00ednica Odontol\u00f3gica Premium</div>\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.22s\">\n      <div class=\"divider\"></div>\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.3s;width:100%\">\n      <div class=\"hero-img-wrap\">\n        <img src=\"uploads/user_2118/pasta/6a8466ace4e562.20138331.jpeg\" alt=\"Consult\u00f3rio odontol\u00f3gico moderno\" loading=\"lazy\" style=\"cursor: pointer;\">\n      </div>\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.38s\">\n      <p class=\"tagline\">Sorrisos transformados com <strong>cuidado, tecnologia e eleg\u00e2ncia</strong>. Agende sua consulta e descubra o melhor da odontologia.</p>\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.46s;width:100%\">\n      <button id=\"startBtn\" onclick=\"goToPage2()\">\n        <span class=\"btn-shine\"></span>\n        <svg width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 24 24\"><path d=\"M8 2h8a2 2 0 012 2v16a2 2 0 01-2 2H8a2 2 0 01-2-2V4a2 2 0 012-2z\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M12 17h.01\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"></path><rect x=\"9\" y=\"7\" width=\"6\" height=\"5\" rx=\"1\" stroke=\"#fff\" stroke-width=\"2\"></rect></svg>\n        <span id=\"btnLabel\">Iniciar Atendimento</span>\n        <span class=\"spinner\" id=\"btnSpinner\"></span>\n      </button>\n    </div>\n\n    <div class=\"fade-el links-list visible\" style=\"transition-delay:.54s\">\n\n      <a class=\"link-btn\" href=\"#\" onclick=\"return false\">\n        <div class=\"ico ico-green\">\n          <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"white\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\" stroke=\"white\" stroke-width=\"2\" fill=\"none\"></rect><path d=\"M16 2v4M8 2v4M3 10h18\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"></path><circle cx=\"8\" cy=\"15\" r=\"1.5\" fill=\"white\"></circle><circle cx=\"12\" cy=\"15\" r=\"1.5\" fill=\"white\"></circle></svg>\n        </div>\n        <div class=\"lbl\">Agendar Consulta <span>Escolha o melhor hor\u00e1rio</span></div>\n        <span>\u203a</span>\n      </a>\n\n      <a class=\"link-btn\" href=\"#\" onclick=\"return false\">\n        <div class=\"ico ico-blue\">\n          <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"white\" stroke-width=\"2\"></circle><path d=\"M12 6v6l4 2\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"></path></svg>\n        </div>\n        <div class=\"lbl\">Hor\u00e1rios de Funcionamento <span>Seg-Sex 8h-18h | Sab 8h-13h</span></div>\n        <span>\u203a</span>\n      </a>\n\n      <a class=\"link-btn\" href=\"#\" onclick=\"return false\">\n        <div class=\"ico ico-gold\">\n          <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z\" stroke=\"white\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></svg>\n        </div>\n        <div class=\"lbl\">Nossos Servicos <span>Implantes, Ortodontia, Estetica</span></div>\n        <span>\u203a</span>\n      </a>\n\n    </div>\n\n    <div class=\"fade-el visible\" style=\"transition-delay:.7s\">\n      <p class=\"bio-footer\">\u00a9 2025 Cl\u00ednica Inga Odonto \u00b7 Todos os direitos reservados</p>\n    </div>\n\n  </div>\n</div>\n\n<!-- \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PAGE 2 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 -->\n<div id=\"page2\" class=\"page\">\n  <div class=\"form-header\">\n    <button class=\"back-btn\" onclick=\"goToPage1()\">\u2190 Voltar</button>\n    <h1>Agendamento Online</h1>\n    <p>Preencha os dados abaixo para reservar sua consulta</p>\n  </div>\n\n  <div class=\"form-card\">\n\n    <div class=\"form-section-label\">Dados Pessoais</div>\n\n    <div class=\"field\">\n      <label>Nome completo</label>\n      <input type=\"text\" id=\"f-nome\" placeholder=\"Ex: Maria Oliveira\" autocomplete=\"name\">\n    </div>\n\n    <div class=\"row2\">\n      <div class=\"field\">\n        <label>Telefone / WhatsApp</label>\n        <input type=\"tel\" id=\"f-tel\" placeholder=\"(00) 00000-0000\" autocomplete=\"tel\">\n      </div>\n      <div class=\"field\">\n        <label>Data de nascimento</label>\n        <input type=\"date\" id=\"f-nasc\">\n      </div>\n    </div>\n\n    <div class=\"field\">\n      <label>E-mail</label>\n      <input type=\"email\" id=\"f-email\" placeholder=\"seuemail@exemplo.com\" autocomplete=\"email\">\n    </div>\n\n    <div class=\"form-section-label\">Detalhes da Consulta</div>\n\n    <div class=\"row2\">\n      <div class=\"field\">\n        <label>Data preferida</label>\n        <input type=\"date\" id=\"f-data\">\n      </div>\n      <div class=\"field\">\n        <label>Horario preferido</label>\n        <select id=\"f-hora\">\n          <option value=\"\">Selecione</option>\n          <option>08:00</option>\n          <option>09:00</option>\n          <option>10:00</option>\n          <option>11:00</option>\n          <option>14:00</option>\n          <option>15:00</option>\n          <option>16:00</option>\n          <option>17:00</option>\n        </select>\n      </div>\n    </div>\n\n    <div class=\"field\">\n      <label>Especialidade</label>\n      <select id=\"f-esp\">\n        <option value=\"\">Selecione a especialidade</option>\n        <option>Clinico Geral / Prevencao</option>\n        <option>Ortodontia (Aparelho)</option>\n        <option>Implante Dentario</option>\n        <option>Estetica e Clareamento</option>\n        <option>Endodontia (Canal)</option>\n        <option>Periodontia (Gengiva)</option>\n        <option>Odontopediatria (Criancas)</option>\n        <option>Protese Dentaria</option>\n      </select>\n    </div>\n\n    <div class=\"field\">\n      <label>Como nos conheceu?</label>\n      <select id=\"f-origem\">\n        <option value=\"\">Selecione</option>\n        <option>Instagram</option>\n        <option>Indicacao de amigo</option>\n        <option>Google</option>\n        <option>Panfleto / Outdoor</option>\n        <option>Outro</option>\n      </select>\n    </div>\n\n    <div class=\"field\">\n      <label>Observacoes (opcional)</label>\n      <textarea id=\"f-obs\" placeholder=\"Descreva brevemente seu caso ou duvidas...\"></textarea>\n    </div>\n\n    <div class=\"notice\">\n      \ud83d\udd12 Seus dados sao protegidos. Este formulario e apenas demonstrativo e nenhuma informacao e enviada ou armazenada.\n    </div>\n\n    <button class=\"submit-btn\" onclick=\"submitForm()\">\n      <svg width=\"18\" height=\"18\" fill=\"none\" viewBox=\"0 0 24 24\"><path d=\"M20 6L9 17l-5-5\" stroke=\"white\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n      Confirmar Agendamento\n    </button>\n\n  </div>\n</div>\n\n<!-- Success Modal -->\n<div class=\"success-overlay\" id=\"successOverlay\">\n  <div class=\"success-card\">\n    <div class=\"success-icon\">\ud83c\udf38</div>\n    <h2>Solicitacao Recebida!</h2>\n    <p>Obrigado pela preferencia. Nossa equipe entrara em contato em breve para confirmar seu horario na <strong>Inga Odonto</strong>.</p>\n    <button onclick=\"closeSuccess()\">Voltar ao Inicio</button>\n  </div>\n</div>\n\n<script>\n  function initFade(){\n    var els=document.querySelectorAll('#page1 .fade-el');\n    els.forEach(function(el,i){\n      setTimeout(function(){el.classList.add('visible')},80+i*90);\n    });\n  }\n\n  function goToPage2(){\n    var btn=document.getElementById('startBtn');\n    var lbl=document.getElementById('btnLabel');\n    var sp=document.getElementById('btnSpinner');\n    lbl.textContent='Carregando...';\n    sp.style.display='inline-block';\n    btn.disabled=true;\n    setTimeout(function(){\n      document.getElementById('page1').classList.remove('active');\n      document.getElementById('page2').classList.add('active');\n      window.scrollTo(0,0);\n      lbl.textContent='Iniciar Atendimento';\n      sp.style.display='none';\n      btn.disabled=false;\n      setDefaultDate();\n    },1400);\n  }\n\n  function goToPage1(){\n    document.getElementById('page2').classList.remove('active');\n    document.getElementById('page1').classList.add('active');\n    window.scrollTo(0,0);\n  }\n\n  function setDefaultDate(){\n    var d=new Date();\n    d.setDate(d.getDate()+1);\n    var yyyy=d.getFullYear();\n    var mm=String(d.getMonth()+1).padStart(2,'0');\n    var dd=String(d.getDate()).padStart(2,'0');\n    var el=document.getElementById('f-data');\n    if(el&&!el.value)el.value=yyyy+'-'+mm+'-'+dd;\n  }\n\n  function submitForm(){\n    var nome=document.getElementById('f-nome').value.trim();\n    var tel=document.getElementById('f-tel').value.trim();\n    if(!nome||!tel){\n      alert('Por favor, preencha ao menos seu nome e telefone.');\n      return;\n    }\n    document.getElementById('successOverlay').classList.add('show');\n  }\n\n  function closeSuccess(){\n    document.getElementById('successOverlay').classList.remove('show');\n    document.getElementById('f-nome').value='';\n    document.getElementById('f-tel').value='';\n    document.getElementById('f-email').value='';\n    document.getElementById('f-nasc').value='';\n    document.getElementById('f-data').value='';\n    document.getElementById('f-hora').value='';\n    document.getElementById('f-esp').value='';\n    document.getElementById('f-origem').value='';\n    document.getElementById('f-obs').value='';\n    goToPage1();\n  }\n\n  document.addEventListener('DOMContentLoaded',function(){initFade();});\n</script>\n\n</body></html>"
+            },
+            "position": {
+                "x": -218,
+                "y": -49
+            }
+        }
+    ],
+    "edges": [
+        {
+            "id": "e_srv_clar",
+            "from": "wpp_servicos",
+            "to": "wpp_clareamento",
+            "option_index": 0
+        },
+        {
+            "id": "e_srv_apar",
+            "from": "wpp_servicos",
+            "to": "wpp_aparelho",
+            "option_index": 1
+        },
+        {
+            "id": "e_srv_impl",
+            "from": "wpp_servicos",
+            "to": "wpp_implante",
+            "option_index": 2
+        },
+        {
+            "id": "e_srv_limp",
+            "from": "wpp_servicos",
+            "to": "wpp_limpeza",
+            "option_index": 3
+        },
+        {
+            "id": "e_srv_fac",
+            "from": "wpp_servicos",
+            "to": "wpp_facetas",
+            "option_index": 4
+        },
+        {
+            "id": "e_srv_maps",
+            "from": "wpp_servicos",
+            "to": "rd_maps",
+            "option_index": 5
+        },
+        {
+            "id": "e_srv_atend",
+            "from": "wpp_servicos",
+            "to": "sw_atendente",
+            "option_index": 6
+        },
+        {
+            "id": "e_clar_ag",
+            "from": "wpp_clareamento",
+            "to": "wpp_confirm",
+            "option_index": 0
+        },
+        {
+            "id": "e_clar_back",
+            "from": "wpp_clareamento",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "id": "e_apar_ag",
+            "from": "wpp_aparelho",
+            "to": "wpp_confirm",
+            "option_index": 0
+        },
+        {
+            "id": "e_apar_back",
+            "from": "wpp_aparelho",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "id": "e_impl_ag",
+            "from": "wpp_implante",
+            "to": "wpp_confirm",
+            "option_index": 0
+        },
+        {
+            "id": "e_impl_back",
+            "from": "wpp_implante",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "id": "e_limp_ag",
+            "from": "wpp_limpeza",
+            "to": "wpp_confirm",
+            "option_index": 0
+        },
+        {
+            "id": "e_limp_back",
+            "from": "wpp_limpeza",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "id": "e_fac_ag",
+            "from": "wpp_facetas",
+            "to": "wpp_confirm",
+            "option_index": 0
+        },
+        {
+            "id": "e_fac_back",
+            "from": "wpp_facetas",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "id": "e_conf_sim",
+            "from": "wpp_confirm",
+            "to": "sw_0",
+            "option_index": 0
+        },
+        {
+            "id": "e_conf_back",
+            "from": "wpp_confirm",
+            "to": "wpp_servicos",
+            "option_index": 1
+        },
+        {
+            "from": "wpp_0",
+            "to": "wpp_servicos"
+        },
+        {
+            "from": "node_0ll1cesc9",
+            "to": "wpp_0"
+        }
+    ],
+    "track_labels": []
+}
